@@ -3,7 +3,9 @@
 A collection of all [Font Awesome](https://fontawesome.com) Free SVG icon paths as Java enum constants -- ready to be
 used in any Java program.
 
-![FontAwesome](https://github.com/Maran-Tools/svgnode/blob/demo/demo/library_fontawesome.webp)
+| Light                                                                                              | Dark                                                                                             |
+|----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| ![FontAwesome light](https://github.com/Maran-Tools/svgnode/blob/demo/docs/fontawesome-light.webp) | ![FontAwesome dark](https://github.com/Maran-Tools/svgnode/blob/demo/docs/fontawesome-dark.webp) |
 
 ## Features
 
