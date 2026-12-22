@@ -3,15 +3,15 @@ package tools.maran.svg.fontawesome;
 import tools.maran.svg.SVG;
 
 /// Font Awesome Free SVG Icons - Brands.
-/// Contains all Brands SVG paths, which can be retrieved by calling {@link #path()} or {@link #toString()}.
+/// Contains all Brands SVG paths, which can be retrieved by calling [#path()] or [#toString()].
 ///
 /// ---
 /// Copyright (C) [Font Awesome](https://fontawesome.com)
 ///
 /// SVG icons are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 ///
-/// [Font Awesome License](https://fontawesome.com/license/free)
-/// [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+/// - [Font Awesome License](https://fontawesome.com/license/free)
+/// - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 ///
 /// @author Marius Hanl
 public enum FABrand implements SVG {
