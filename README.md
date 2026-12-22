@@ -10,7 +10,7 @@ used in any Java program.
 ## Features
 
 - 🎨 All Font Awesome Free icons as Java enums: Solid, Regular, and Brand
-- 🔗 No dependencies
+- 🔗 No dependencies except the tiny [SVG](https://github.com/Maran-Tools/svg) interface
 - 📐 Designed as a companion library for [SvgNode](https://github.com/Maran-Tools/svgnode) for use in JavaFX applications -- but works in any Java context
 
 ## Installation
@@ -27,14 +27,14 @@ used in any Java program.
 <dependency>
     <groupId>tools.maran</groupId>
     <artifactId>svg-fontawesome</artifactId>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```groovy
-implementation 'tools.maran:svg-fontawesome:1.1.0'
+implementation 'tools.maran:svg-fontawesome:1.1.1'
 ```
 
 ## Usage
@@ -84,6 +84,12 @@ SvgNode node = new SvgNode(FASolid.HOME.path(), 32);
 ```
 
 ## Changelog
+
+### Version 1.1.1
+
+- Initialize the icons at build time in GraalVM native images, for a smaller binary and faster startup
+- Improve documentation
+- Update dependencies
 
 ### Version 1.1.0
 

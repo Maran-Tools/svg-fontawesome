@@ -8,7 +8,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 
-/// Smoke tests for {@link FABrand}.
+/// Smoke tests for [FABrand].
 ///
 /// @author Marius Hanl
 class FABrandTest {
